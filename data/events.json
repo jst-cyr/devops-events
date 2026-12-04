@@ -8723,10 +8723,11 @@
         "venue": "Barcelona International Convention Centre (CCIB)"
       },
       "cost": {
-        "is_free": true,
-        "lowest_price": null,
-        "cost_level": "free",
-        "notes": "Bundled into KubeCon Europe 2027 All-Access pass; 2027 pricing not yet published."
+        "is_free": false,
+        "lowest_price": 875,
+        "price_currency": "EUR",
+        "cost_level": "premium",
+        "notes": "No separate co-located or one-day ticket: co-located day requires the KubeCon + CloudNativeCon Europe 2027 All-Access pass (KubeCon-only pass excludes CNCF-hosted co-located events). All-Access excl. 21% VAT, standard rate (Nov 19 2026-Feb 4 2027): Individual EUR 875 (lowest general-public), Corporate EUR 1,610; Academic EUR 250 (restricted tier). Late rate (Feb 5-Mar 18): Individual 1,145, Corporate 2,035. Checked 2026-12-03."
       },
       "cfp": {
         "has_cfp": true,
@@ -8765,10 +8766,11 @@
         "venue": "CCIB"
       },
       "cost": {
-        "is_free": true,
-        "lowest_price": null,
-        "cost_level": "free",
-        "notes": "Bundled into KubeCon Europe 2027 All-Access pass; 2027 pricing not yet published."
+        "is_free": false,
+        "lowest_price": 875,
+        "price_currency": "EUR",
+        "cost_level": "premium",
+        "notes": "No separate co-located or one-day ticket: co-located day requires the KubeCon + CloudNativeCon Europe 2027 All-Access pass (KubeCon-only pass excludes CNCF-hosted co-located events). All-Access excl. 21% VAT, standard rate (Nov 19 2026-Feb 4 2027): Individual EUR 875 (lowest general-public), Corporate EUR 1,610; Academic EUR 250 (restricted tier). Late rate (Feb 5-Mar 18): Individual 1,145, Corporate 2,035. Checked 2026-12-03."
       },
       "cfp": {
         "has_cfp": true,
@@ -8807,10 +8809,11 @@
         "venue": "CCIB"
       },
       "cost": {
-        "is_free": true,
-        "lowest_price": null,
-        "cost_level": "free",
-        "notes": "Bundled into KubeCon Europe 2027 All-Access pass; 2027 pricing not yet published."
+        "is_free": false,
+        "lowest_price": 875,
+        "price_currency": "EUR",
+        "cost_level": "premium",
+        "notes": "No separate co-located or one-day ticket: co-located day requires the KubeCon + CloudNativeCon Europe 2027 All-Access pass (KubeCon-only pass excludes CNCF-hosted co-located events). All-Access excl. 21% VAT, standard rate (Nov 19 2026-Feb 4 2027): Individual EUR 875 (lowest general-public), Corporate EUR 1,610; Academic EUR 250 (restricted tier). Late rate (Feb 5-Mar 18): Individual 1,145, Corporate 2,035. Checked 2026-12-03."
       },
       "cfp": {
         "has_cfp": true,
@@ -8889,10 +8892,11 @@
         "venue": null
       },
       "cost": {
-        "is_free": true,
-        "lowest_price": null,
-        "cost_level": "free",
-        "notes": "Bundled into KubeCon Europe 2027 All-Access pass; 2027 pricing not yet published."
+        "is_free": false,
+        "lowest_price": 875,
+        "price_currency": "EUR",
+        "cost_level": "premium",
+        "notes": "No separate co-located or one-day ticket: co-located day requires the KubeCon + CloudNativeCon Europe 2027 All-Access pass (KubeCon-only pass excludes CNCF-hosted co-located events). All-Access excl. 21% VAT, standard rate (Nov 19 2026-Feb 4 2027): Individual EUR 875 (lowest general-public), Corporate EUR 1,610; Academic EUR 250 (restricted tier). Late rate (Feb 5-Mar 18): Individual 1,145, Corporate 2,035. Checked 2026-12-03."
       },
       "cfp": {
         "has_cfp": true,
@@ -9300,10 +9304,11 @@
         "cfp_status": "open"
       },
       "cost": {
-        "is_free": true,
-        "lowest_price": null,
-        "cost_level": "free",
-        "notes": "2027 KubeCon+CloudNativeCon Europe ticket pricing not yet published as of 2026-10-08. Attendance requires paid KubeCon+CloudNativeCon Europe 2027 registration, except accepted CFP speakers who receive a complimentary All-Access pass. Unknown-pricing rule applied pending published ticket prices."
+        "is_free": false,
+        "lowest_price": 875,
+        "price_currency": "EUR",
+        "cost_level": "premium",
+        "notes": "No separate co-located or one-day ticket: co-located day requires the KubeCon + CloudNativeCon Europe 2027 All-Access pass (KubeCon-only pass excludes CNCF-hosted co-located events). All-Access excl. 21% VAT, standard rate (Nov 19 2026-Feb 4 2027): Individual EUR 875 (lowest general-public), Corporate EUR 1,610; Academic EUR 250 (restricted tier). Late rate (Feb 5-Mar 18): Individual 1,145, Corporate 2,035. Checked 2026-12-03."
       },
       "notes": "Pre-conference co-located day at KubeCon + CloudNativeCon Europe 2027 (Mar 15-18). No virtual attendance option. CFP eligibility: TOC Representative / Graduated Project Maintainer-Org Member / TAG Chair-Tech Lead-WG Lead / Incubating Project Maintainer.",
       "last_verified_at": "2026-10-08T20:23:39.912Z",
@@ -11399,10 +11404,11 @@
         "venue": "Van der Valk Hotel Amsterdam - Amstel"
       },
       "cost": {
-        "is_free": true,
-        "lowest_price": null,
-        "cost_level": "free",
-        "notes": "Ticket page shows stale 2026 pricing/TICKET SALES START SOON; unconfirmed for 2027, defaulted to free per unknown-pricing rule."
+        "is_free": false,
+        "lowest_price": 449,
+        "price_currency": "EUR",
+        "cost_level": "premium",
+        "notes": "Early-bird on-site prices (EUR): Conference Day from 449 (orig 599); Workshop Day from 449; 2-Day Pass from 719; 3-Day Pass from 1,079; all days + bootcamp from 1,529. Early bird until 2026-12-17. EUR 449 is about USD 520 so cost_level is premium (near the standard/premium boundary). Remote tickets on a separate page. Checked 2026-12-03."
       },
       "cfp": {
         "has_cfp": true,
@@ -11872,10 +11878,11 @@
         "cfp_status": "open"
       },
       "cost": {
-        "is_free": true,
-        "cost_level": "free",
-        "lowest_price": null,
-        "notes": "2027 pricing not published (2026 edition was $45 general); Pricing not published; assumed free until confirmed (unknown-pricing rule)."
+        "is_free": false,
+        "lowest_price": 45,
+        "price_currency": "USD",
+        "cost_level": "budget",
+        "notes": "Conference Day (Sat 2027-04-17): $45 regular, $30 students/military/government. Black Friday/Cyber Week sale $25 ($15 students/mil/gov) ends 2026-12-04 11:59 PM EST. Training Day (Apr 16) registered separately. Checked 2026-12-03 at https://bsidestampa.net"
       },
       "notes": "bsidestampa.net still shows 2026 content; 2027 dates/CFP confirmed on Sessionize page.",
       "created_at": "2026-11-19T20:08:31.007Z"
