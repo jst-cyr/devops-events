@@ -12157,6 +12157,486 @@
         "cost_level": "free",
         "notes": "Pricing not published on the Meetup or Sessionize pages; assumed free until confirmed (past meetups appear free)."
       }
+    },
+    {
+      "event_type": "conference",
+      "last_verified_at": "2026-12-03T00:00:00Z",
+      "id": "cloud-native-container-day-2027",
+      "name": "Cloud Native & Container Day 2027",
+      "event_url": "https://www.conoa.se/cloud-native-container-day",
+      "start_date": "2027-04-07",
+      "end_date": "2027-04-07",
+      "delivery": "in_person",
+      "tags": [
+        "cloud-native",
+        "containers",
+        "kubernetes"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Stockholm",
+        "region": null,
+        "country": "Sweden",
+        "country_code": "SE",
+        "is_online": false,
+        "venue": null
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Pricing not published yet; assumed free until confirmed."
+      },
+      "cfp": {
+        "has_cfp": false,
+        "cfp_url": null,
+        "cfp_open_date": null,
+        "cfp_close_date": null,
+        "cfp_timezone": null,
+        "cfp_status": "unknown"
+      },
+      "timezone": "Europe/Stockholm",
+      "notes": "Canonical URL extracted via explicit outbound link. Organizer: Conoa with Proact."
+    },
+    {
+      "event_type": "conference",
+      "last_verified_at": "2026-12-03T00:00:00Z",
+      "id": "cloud-native-days-italy-2027",
+      "name": "Cloud Native Days Italy 2027",
+      "event_url": "https://cloudnativedaysitaly.org",
+      "start_date": "2027-05-19",
+      "end_date": "2027-05-20",
+      "delivery": "in_person",
+      "tags": [
+        "cloud-native",
+        "kubernetes",
+        "platform-engineering",
+        "observability"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Bologna",
+        "region": null,
+        "country": "Italy",
+        "country_code": "IT",
+        "is_online": false,
+        "venue": "Savoia Hotel Regency"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 85,
+        "price_currency": "EUR",
+        "cost_level": "budget",
+        "notes": "Very Early Bird EUR 85 (Jan 1-31), Early Bird EUR 100, Regular EUR 160; excl. 22% VAT."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": null,
+        "cfp_open_date": null,
+        "cfp_close_date": null,
+        "cfp_timezone": null,
+        "cfp_status": "unknown"
+      },
+      "notes": "Canonical URL resolved via official site. Official dates May 19-20 (dev.events had 05-20). CFP section exists but no submission link/deadline yet."
+    },
+    {
+      "event_type": "conference",
+      "last_verified_at": "2026-12-03T00:00:00Z",
+      "id": "devopsdays-nashville-2027",
+      "name": "DevOpsDays Nashville 2027",
+      "event_url": "https://dodnashville.com",
+      "start_date": "2027-05-20",
+      "end_date": "2027-05-21",
+      "delivery": "in_person",
+      "tags": [
+        "devops"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Murfreesboro",
+        "region": "Tennessee",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": false,
+        "venue": "Middle Tennessee State University"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 125,
+        "price_currency": "USD",
+        "cost_level": "standard",
+        "notes": "Ticket $125 incl. breakfast and lunch both days."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://sessionize.com/devopsdays-nashville-2027/",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-01-31",
+        "cfp_timezone": "America/Chicago",
+        "cfp_status": "open"
+      },
+      "timezone": "America/Chicago",
+      "notes": "Branded Nashville; venue MTSU, Murfreesboro. Alternate listing: https://devopsdays.org/events/2027-nashville/welcome/"
+    },
+    {
+      "event_type": "conference",
+      "last_verified_at": "2026-12-03T00:00:00Z",
+      "id": "devopscon-san-diego-2027",
+      "name": "DevOpsCon San Diego 2027",
+      "event_url": "https://devopscon.io/san-diego/",
+      "start_date": "2027-05-24",
+      "end_date": "2027-05-28",
+      "delivery": "hybrid",
+      "tags": [
+        "devops",
+        "kubernetes",
+        "ci-cd",
+        "platform-engineering",
+        "devsecops"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "San Diego",
+        "region": "California",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": true,
+        "venue": "Hyatt Regency La Jolla at Aventine"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 539,
+        "price_currency": "USD",
+        "cost_level": "premium",
+        "notes": "Early-bird single day $539 (regular $799) until Feb 11; remote tickets available."
+      },
+      "cfp": {
+        "has_cfp": false,
+        "cfp_url": null,
+        "cfp_open_date": null,
+        "cfp_close_date": null,
+        "cfp_timezone": null,
+        "cfp_status": "unknown"
+      },
+      "notes": "No San Diego-specific CFP found; the linked Sessionize CFP is the Amsterdam edition. Re-check https://devopscon.io/call-for-papers-new/."
+    },
+    {
+      "event_type": "conference",
+      "last_verified_at": "2026-12-03T00:00:00Z",
+      "id": "devopsdays-geneva-2027",
+      "name": "DevOpsDays Geneva 2027",
+      "event_url": "https://devopsdays.org/events/2027-geneva/welcome/",
+      "start_date": "2027-05-25",
+      "end_date": "2027-05-26",
+      "delivery": "in_person",
+      "tags": [
+        "devops"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Geneva",
+        "region": "Geneva",
+        "country": "Switzerland",
+        "country_code": "CH",
+        "is_online": false,
+        "venue": "HEG, Campus Battelle"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Registration pages checked, no ticket prices listed; assumed free until confirmed."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://devopsdays.org/events/2027-geneva/propose/",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-02-07",
+        "cfp_timezone": null,
+        "cfp_status": "open"
+      },
+      "notes": "Phase 4 devopsdays crawl also found this event (same URL)."
+    },
+    {
+      "event_type": "conference",
+      "last_verified_at": "2026-12-03T00:00:00Z",
+      "id": "devops-pro-europe-2027",
+      "name": "DevOps Pro Europe 2027",
+      "event_url": "https://devopsproeurope.eu/",
+      "start_date": "2027-05-25",
+      "end_date": "2027-05-28",
+      "delivery": "in_person",
+      "tags": [
+        "devops",
+        "sre",
+        "kubernetes",
+        "platform-engineering",
+        "observability"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Riga",
+        "region": null,
+        "country": "Latvia",
+        "country_code": "LV",
+        "is_online": false,
+        "venue": "Apollo Kino Akropole"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 390,
+        "price_currency": "EUR",
+        "cost_level": "standard",
+        "notes": "1-day workshop EUR 390 excl. VAT; 3-day onsite EUR 730; 4-day EUR 960."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://airtable.com/appHxAEL0xN1OErFQ/pag3NDDzoyeWtaF4H/form",
+        "cfp_open_date": null,
+        "cfp_close_date": null,
+        "cfp_timezone": null,
+        "cfp_status": "unknown"
+      },
+      "timezone": "Europe/Riga",
+      "notes": "Canonical URL via 301 from devopspro.lt. CFP deadline not stated."
+    },
+    {
+      "event_type": "user_group",
+      "last_verified_at": "2026-12-03T00:00:00Z",
+      "id": "panug-pittsburgh-fall-2026",
+      "name": "(PA)NUG Pittsburgh Fall Event 2026",
+      "event_url": "https://www.usnua.com/panug-pittsburgh-fall-event-2026",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "delivery": "in_person",
+      "tags": [
+        "networking",
+        "network-automation"
+      ],
+      "source": "usnua.com",
+      "location": {
+        "city": "Pittsburgh",
+        "region": "Pennsylvania",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": false,
+        "venue": "Hofbrauhaus Pittsburgh, 2705 S Water St, Pittsburgh, PA 15203"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Pricing not listed (RSVP only); USNUA meetups are free; assumed free until confirmed."
+      },
+      "cfp": {
+        "has_cfp": false,
+        "cfp_url": null,
+        "cfp_open_date": null,
+        "cfp_close_date": null,
+        "cfp_timezone": null,
+        "cfp_status": "unknown"
+      },
+      "timezone": "America/New_York",
+      "notes": "Found by manual homepage check because fetch-usnua-events.mjs returned 0 events (site layout changed). Event is today (5-8 PM ET)."
+    },
+    {
+      "event_type": "conference",
+      "last_verified_at": "2026-12-03T00:00:00Z",
+      "id": "bsidesslc-2027",
+      "name": "BSidesSLC 2027",
+      "event_url": "https://bsidesslc.org",
+      "start_date": "2027-05-06",
+      "end_date": "2027-05-07",
+      "delivery": "in_person",
+      "tags": [
+        "security",
+        "bsides",
+        "infosec"
+      ],
+      "source": "bsides.org",
+      "location": {
+        "city": "Sandy",
+        "region": "Utah",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": false,
+        "venue": "Conference Center at Miller Campus"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Eventbrite ticket sales open 2027-02-08; no prices published; assumed free until confirmed."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://sessionize.com/bsidesslc-2027/",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-02-05",
+        "cfp_timezone": "America/Denver",
+        "cfp_status": "open"
+      },
+      "timezone": "America/Denver",
+      "notes": "2027 dates planned but not explicitly confirmed on site."
+    },
+    {
+      "event_type": "conference",
+      "last_verified_at": "2026-12-03T00:00:00Z",
+      "id": "bsides-seattle-2027",
+      "name": "BSides Seattle 2027",
+      "event_url": "https://bsidesseattle.com/",
+      "start_date": "2027-03-05",
+      "end_date": "2027-03-06",
+      "delivery": "in_person",
+      "tags": [
+        "security",
+        "bsides",
+        "infosec"
+      ],
+      "source": "bsides.org",
+      "location": {
+        "city": "Redmond",
+        "region": "Washington",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": false,
+        "venue": "Building 92, 15010 NE 36th St"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Tickets via Humanitix; prices not verified; assumed free until confirmed."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://sessionize.com/bsides-seattle-2027",
+        "cfp_open_date": null,
+        "cfp_close_date": null,
+        "cfp_timezone": null,
+        "cfp_status": "closed"
+      },
+      "notes": "Venue is Redmond, WA. CFP closed, no close date stated. Validator confidence low-moderate (no agenda yet)."
+    },
+    {
+      "event_type": "conference",
+      "last_verified_at": "2026-12-03T00:00:00Z",
+      "id": "bsides-regina-2027",
+      "name": "BSides Regina 2027",
+      "event_url": "https://bsidesregina.ca/",
+      "start_date": "2027-03-17",
+      "end_date": "2027-03-18",
+      "delivery": "in_person",
+      "tags": [
+        "security",
+        "bsides",
+        "infosec"
+      ],
+      "source": "bsides.org",
+      "location": {
+        "city": "Regina",
+        "region": "Saskatchewan",
+        "country": "Canada",
+        "country_code": "CA",
+        "is_online": false,
+        "venue": "Atlas Hotel"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 25,
+        "price_currency": "CAD",
+        "cost_level": "budget",
+        "notes": "$25 student, $50 professional (currency assumed CAD). Registration: https://3common.com/bsidesregina2027"
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://forms.gle/yn8sNdond1P5ckH76",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-01-02",
+        "cfp_timezone": null,
+        "cfp_status": "open"
+      },
+      "timezone": "America/Regina",
+      "notes": "Workshops 03-17, main conference 03-18."
+    },
+    {
+      "event_type": "conference",
+      "last_verified_at": "2026-12-03T00:00:00Z",
+      "id": "bsides-sgf-2027",
+      "name": "BSides SGF 2027",
+      "event_url": "https://sessionize.com/sgf-bsides/",
+      "start_date": "2027-03-30",
+      "end_date": "2027-03-30",
+      "delivery": "in_person",
+      "tags": [
+        "security",
+        "bsides",
+        "infosec"
+      ],
+      "source": "bsides.org",
+      "location": {
+        "city": "Springfield",
+        "region": "Missouri",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": false,
+        "venue": "DoubleTree Hotel"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "No ticket page found; assumed free until confirmed."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://sessionize.com/sgf-bsides/",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-01-31",
+        "cfp_timezone": "America/Chicago",
+        "cfp_status": "open"
+      },
+      "timezone": "America/Chicago",
+      "notes": "Official site bsidessgf.com failed DNS, so the Sessionize page is used as event_url; re-check. Part of Springfield Tech Week."
+    },
+    {
+      "event_type": "conference",
+      "last_verified_at": "2026-12-03T00:00:00Z",
+      "id": "devopsdays-tokyo-2027",
+      "name": "devopsdays Tokyo 2027",
+      "event_url": "https://devopsdays.org/events/2027-tokyo/",
+      "start_date": "2027-04-13",
+      "end_date": "2027-04-14",
+      "delivery": "hybrid",
+      "tags": [
+        "devops"
+      ],
+      "source": "devopsdays.org",
+      "location": {
+        "city": "Tokyo",
+        "region": null,
+        "country": "Japan",
+        "country_code": "JP",
+        "is_online": true,
+        "venue": "Osaki Bright Core Hall"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 15000,
+        "price_currency": "JPY",
+        "cost_level": "standard",
+        "notes": "Pretix: in-person JPY 25,000; online-only JPY 15,000 (incl. tax). https://pretix.eu/devopsdaystokyo/2027/"
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://devopsdays.org/events/2027-tokyo/propose/",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-03-01",
+        "cfp_timezone": null,
+        "cfp_status": "open"
+      },
+      "timezone": "Asia/Tokyo",
+      "notes": "Found in Phase 4 devopsdays crawl. CFP date may be unconfirmed (organizer site says call for speakers in preparation). Sessions in Japanese and English."
     }
   ]
 }
