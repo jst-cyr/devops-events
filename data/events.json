@@ -10862,7 +10862,7 @@
         "cfp_open_date": "2026-10-01",
         "cfp_close_date": "2026-11-15",
         "cfp_timezone": "Europe/London",
-        "cfp_status": "open"
+        "cfp_status": "closed"
       },
       "notes": "Canonical URL resolved via web search cross-reference (dev.events page server error; official site itself 403'd to fetch)."
     },
@@ -11162,10 +11162,11 @@
         "venue": "Everyman Canary Wharf, London"
       },
       "cost": {
-        "is_free": true,
-        "lowest_price": null,
-        "cost_level": "free",
-        "notes": "Paid ticket tiers exist but no numeric price published; free Community Hero tier by approval."
+        "is_free": false,
+        "lowest_price": 99,
+        "price_currency": "GBP",
+        "cost_level": "budget",
+        "notes": "Official page (checked 2026-12-17): Early Bird Personal GBP 99 until 2027-02-03, then Personal 199; Early Bird Corporate 199, then Corporate 399. Lowest price rises to 199 (standard) after the early-bird window."
       },
       "cfp": {
         "has_cfp": true,
@@ -11480,9 +11481,11 @@
         "security"
       ],
       "cost": {
-        "is_free": true,
-        "cost_level": "free",
-        "notes": "Pricing not published for 2027 edition (ticket-info page lists Early Bird/Normal/Late Decider tiers but no amounts); assumed free until confirmed per unknown-pricing rule."
+        "is_free": false,
+        "lowest_price": 30,
+        "price_currency": "EUR",
+        "cost_level": "budget",
+        "notes": "Official site (checked 2026-12-17): Early Bird EUR 30 (limited); Normal and Late Decider amounts unpublished; support ticket EUR 150. Page inconsistent on whether sales have opened; Weezevent shop not directly verified."
       },
       "cfp": {
         "has_cfp": false,
@@ -12503,10 +12506,11 @@
         "venue": "Building 92, 15010 NE 36th St"
       },
       "cost": {
-        "is_free": true,
-        "lowest_price": null,
-        "cost_level": "free",
-        "notes": "Tickets via Humanitix; prices not verified; assumed free until confirmed."
+        "is_free": false,
+        "lowest_price": 89.67,
+        "price_currency": "USD",
+        "cost_level": "budget",
+        "notes": "Humanitix tickets page (checked 2026-12-17): Early Bird 89.67 (sales ended 2026-12-04); under-18 participant 13.59 with guardian; patron tiers 271.74/452.90/905.80; scholarship tickets free on request. Current standard adult price unpublished; sales tax may apply; currency inferred USD."
       },
       "cfp": {
         "has_cfp": true,
