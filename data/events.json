@@ -12810,6 +12810,1022 @@
         "cfp_status": "open"
       },
       "notes": "Online component of PlatformCon Flagship Week; talks pre-recorded (15 min), practitioners only, speaker notifications by 2027-02-16. Exact dates per Sessionize (homepage says only \"June 2027\")."
+    },
+    {
+      "id": "conf42-infrastructure-as-code-2027",
+      "name": "Conf42 Infrastructure as Code 2027",
+      "event_url": "https://www.conf42.com/iac2027",
+      "start_date": "2027-04-08",
+      "end_date": "2027-04-08",
+      "delivery": "online",
+      "event_type": "conference",
+      "tags": [
+        "infrastructure-as-code",
+        "devops",
+        "platform"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "Online",
+        "country_code": "XX",
+        "is_online": true,
+        "venue": "Online"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Conf42 page describes it as a free online event."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://cfp.ninja/e/conf42-iac-2027",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-03-11",
+        "cfp_timezone": "UTC",
+        "cfp_status": "open"
+      },
+      "notes": "Canonical URL via conf42.com listing (dev.events page errored). CFP link is event-specific on cfp.ninja (verified lists this event; closes 2027-03-11 23:59 UTC). Agenda not yet published.",
+      "timezone": "UTC",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "cloud-native-rejekts-eu-2027",
+      "name": "Cloud Native Rejekts EU 2027",
+      "event_url": "https://cloud-native.rejekts.io",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-14",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "cloud-native",
+        "kubernetes"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Barcelona",
+        "region": "Catalonia",
+        "country": "Spain",
+        "country_code": "ES",
+        "is_online": false,
+        "venue": null
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Official site: Tickets are free. Registration not yet open; re-check."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://sessionize.com/cloud-native-rejekts-eu-2027/",
+        "cfp_open_date": "2026-12-07",
+        "cfp_close_date": "2027-01-03",
+        "cfp_timezone": "Europe/Paris",
+        "cfp_status": "open"
+      },
+      "notes": "Canonical URL via official site (dev.events page errored). CFP verified on Sessionize (2026-12-07 to 2027-01-03 23:59 UTC+1). Venue TBD.",
+      "timezone": "Europe/Madrid",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "sreday-nyc-2027-q1",
+      "name": "SREday NYC 2027 Q1",
+      "event_url": "https://sreday.com/2027-nyc-q1/",
+      "start_date": "2027-02-26",
+      "end_date": "2027-02-26",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "sre",
+        "devops",
+        "reliability"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "New York",
+        "region": "New York",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": false,
+        "venue": "Harness HQ, 45 W 45th St"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 74,
+        "price_currency": "USD",
+        "cost_level": "budget",
+        "notes": "Early Bird Personal $74 until 2027-01-14, then $150; corporate $149 early bird then $299. Tickets via lu.ma. Currency assumed USD from $ symbol."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://cfp.ninja/e/sreday-2027-nyc-q1",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-01-29",
+        "cfp_timezone": "UTC",
+        "cfp_status": "open"
+      },
+      "notes": "Official event page links the event-specific cfp.ninja page (verified, closes 2027-01-29 23:59 UTC).",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "sreday-san-francisco-2027-q2",
+      "name": "SREday San Francisco 2027 Q2",
+      "event_url": "https://sreday.com/2027-san-francisco-q2/",
+      "start_date": "2027-04-16",
+      "end_date": "2027-04-16",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "sre",
+        "devops",
+        "cloud-native"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "San Francisco",
+        "region": "California",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": false,
+        "venue": "Harness HQ, 55 Stockton St"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 74,
+        "price_currency": "USD",
+        "cost_level": "budget",
+        "notes": "Personal early bird $74 until 2027-03-05, then $149; corporate $149 then $299. Tickets via lu.ma."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://cfp.ninja/e/sreday-2027-san-francisco-q2",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-03-19",
+        "cfp_timezone": "UTC",
+        "cfp_status": "open"
+      },
+      "notes": "Official page found via Luma (guessed /2027-sf-q2/ was 404). cfp.ninja page is event-specific (verified, closes 2027-03-19 23:59 UTC).",
+      "timezone": "America/Los_Angeles",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "sreday-katowice-2027-q2",
+      "name": "SREday Katowice 2027 Q2",
+      "event_url": "https://sreday.com/2027-katowice-q2/",
+      "start_date": "2027-06-09",
+      "end_date": "2027-06-09",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "sre",
+        "devops",
+        "observability"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Katowice",
+        "region": "Silesia",
+        "country": "Poland",
+        "country_code": "PL",
+        "is_online": false,
+        "venue": "Hotel Vienna House Easy by Wyndham Katowice"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Event page: Free to attend, registration required (Luma)."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://cfp.ninja/e/sreday-2027-katowice-q2",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-03-09",
+        "cfp_timezone": null,
+        "cfp_status": "open"
+      },
+      "notes": "CFP link taken from official event page; cfp.ninja page itself could not be fetched (domain blocked) so the listing is unverified — re-check before relying on has_cfp.",
+      "timezone": "Europe/Warsaw",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "platformday-london-2027-q2",
+      "name": "PLATFORMday London 2027 Q2",
+      "event_url": "https://platformday.com/2027-london-q2/",
+      "start_date": "2027-05-13",
+      "end_date": "2027-05-13",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "platform-engineering",
+        "devops",
+        "infrastructure"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": "United Kingdom",
+        "country_code": "GB",
+        "is_online": false,
+        "venue": "Everyman Canary Wharf, Crossrail Place"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 99,
+        "price_currency": "GBP",
+        "cost_level": "budget",
+        "notes": "Personal GBP 99 early bird until 2027-03-31, then 199; corporate 199 then 399."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://cfp.ninja/e/platformday-2027-london-q2",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-04-15",
+        "cfp_timezone": "UTC",
+        "cfp_status": "open"
+      },
+      "notes": "Official page links cfp.ninja event page (listing confirmed by enricher; validator noted aggregator link — verify). Tickets via Luma.",
+      "timezone": "Europe/London",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "devopscon-london-2027",
+      "name": "DevOpsCon London 2027",
+      "event_url": "https://devopscon.io/london/",
+      "start_date": "2027-06-07",
+      "end_date": "2027-06-11",
+      "delivery": "hybrid",
+      "event_type": "conference",
+      "tags": [
+        "devops",
+        "kubernetes",
+        "cloud-native",
+        "platform-engineering",
+        "devsecops"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "London",
+        "region": null,
+        "country": "United Kingdom",
+        "country_code": "GB",
+        "is_online": false,
+        "venue": "Park Plaza Victoria London"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 469,
+        "price_currency": "GBP",
+        "cost_level": "premium",
+        "notes": "Single workshop/conference day from GBP 469 early bird (regular 721) until Feb 11, excl. VAT; livestream available. Per-day price, not full pass."
+      },
+      "cfp": {
+        "has_cfp": false,
+        "cfp_url": null,
+        "cfp_open_date": null,
+        "cfp_close_date": null,
+        "cfp_timezone": null,
+        "cfp_status": "unknown"
+      },
+      "notes": "Main conference June 8-9; workshops June 7 and 10; bootcamps June 10-11. London CFP not verified (linked Sessionize call covers the Amsterdam edition only).",
+      "timezone": "Europe/London",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "devopscon-berlin-2027",
+      "name": "DevOpsCon Berlin 2027",
+      "event_url": "https://devopscon.io/berlin",
+      "start_date": "2027-06-14",
+      "end_date": "2027-06-18",
+      "delivery": "hybrid",
+      "event_type": "conference",
+      "tags": [
+        "devops",
+        "kubernetes",
+        "cloud-native",
+        "platform-engineering",
+        "devsecops"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "Germany",
+        "country_code": "DE",
+        "is_online": false,
+        "venue": "Maritim proArte Hotel"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 469,
+        "price_currency": "EUR",
+        "cost_level": "premium",
+        "notes": "Workshop Day from EUR 469 early bird (regular 699) until Feb 11, excl. VAT; 2-Day Pass from 899; 3-Day Pass from 1,259. Lowest price is a single workshop day."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://callforpapers.sandsmedia.com/",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-01-18",
+        "cfp_timezone": null,
+        "cfp_status": "open"
+      },
+      "notes": "Conference days June 15-16. CFP deadline from devopscon.io/call-for-papers-new/ (timezone not stated).",
+      "timezone": "Europe/Berlin",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "cloud-native-days-france-2027",
+      "name": "Cloud Native Days France 2027",
+      "event_url": "https://www.cloudnativedays.fr",
+      "start_date": "2027-06-03",
+      "end_date": "2027-06-03",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "cloud-native",
+        "devops",
+        "kubernetes"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Paris",
+        "region": "Île-de-France",
+        "country": "France",
+        "country_code": "FR",
+        "is_online": false,
+        "venue": "CENTQUATRE-PARIS"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 159,
+        "price_currency": "EUR",
+        "cost_level": "standard",
+        "notes": "Super Early Bird 129 EUR sold out; Early Bird 159 EUR TTC until 7 Feb 2027, then Regular 199, Last Chance 229; Strategy & Leadership 399."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://cfp.cloudnativedays.fr/2027/submit",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-01-21",
+        "cfp_timezone": null,
+        "cfp_status": "open"
+      },
+      "notes": "Official site /cfp and /billetterie checked 2026-12-17.",
+      "timezone": "Europe/Paris",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "cloud-native-summit-munich-2027",
+      "name": "Cloud Native Summit 2027",
+      "event_url": "https://cloudnativesummit.de/",
+      "start_date": "2027-06-14",
+      "end_date": "2027-06-15",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "cloud-native",
+        "kubernetes",
+        "platform-engineering"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Munich",
+        "region": "Bavaria",
+        "country": "Germany",
+        "country_code": "DE",
+        "is_online": false,
+        "venue": "smartvillage Bogenhausen"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 99,
+        "price_currency": "EUR",
+        "cost_level": "budget",
+        "notes": "Early Bird Individual EUR 99 plus 19% VAT; corporate EUR 209.24 plus VAT (Fienta). Early-bird end date not stated."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://sessionize.com/cloud-native-summit-2027",
+        "cfp_open_date": "2026-09-13",
+        "cfp_close_date": "2027-02-28",
+        "cfp_timezone": "Europe/Berlin",
+        "cfp_status": "open"
+      },
+      "notes": "Sixth edition; organized by Liquid Reply and white duck GmbH.",
+      "timezone": "Europe/Berlin",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "cloudland-2027",
+      "name": "Cloudland 2027",
+      "event_url": "https://www.cloudland.org/",
+      "start_date": "2027-05-31",
+      "end_date": "2027-06-02",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "cloud-native",
+        "devops",
+        "ci-cd"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Soltau",
+        "region": "Lower Saxony",
+        "country": "Germany",
+        "country_code": "DE",
+        "is_online": false,
+        "venue": "Heide Park Soltau"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Pricing not published (site mentions a Super-Saver price via meine.doag.org; ticket page 404). Event is probably PAID — verify manually. Assumed free per unknown-pricing rule."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://sessionize.com/cloudland-2027",
+        "cfp_open_date": "2026-11-09",
+        "cfp_close_date": "2027-03-17",
+        "cfp_timezone": "Europe/Berlin",
+        "cfp_status": "open"
+      },
+      "notes": "DOAG-organized Cloud Native Festival. Delivery assumed in_person (physical venue).",
+      "timezone": "Europe/Berlin",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "kubeauto-day-barcelona-2027",
+      "name": "KubeAuto Day Barcelona 2027",
+      "event_url": "https://kubeauto.day/barcelona",
+      "start_date": "2027-03-15",
+      "end_date": "2027-03-15",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "kubernetes",
+        "cloud-native",
+        "platform-engineering",
+        "co-located"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Barcelona",
+        "region": "Catalonia",
+        "country": "Spain",
+        "country_code": "ES",
+        "is_online": false,
+        "venue": null
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Official page: KubeAuto Day is free to attend (registration via luma.com/kubeautoday-barcelona); no KubeCon pass required."
+      },
+      "cfp": {
+        "has_cfp": false,
+        "cfp_url": null,
+        "cfp_open_date": null,
+        "cfp_close_date": null,
+        "cfp_timezone": null,
+        "cfp_status": "unknown"
+      },
+      "notes": "KubeCon + CloudNativeCon EU co-located day (3:30-8:00 PM). Venue TBD. No speaker application published. KubeAuto Day 2026 editions already tracked.",
+      "timezone": "Europe/Madrid",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "neocloudcon-europe-2027",
+      "name": "NeoCloudCon Europe 2027",
+      "event_url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/neocloudcon",
+      "start_date": "2027-03-15",
+      "end_date": "2027-03-15",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "kubernetes",
+        "gpu",
+        "cloud-native",
+        "co-located"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Barcelona",
+        "region": "Catalonia",
+        "country": "Spain",
+        "country_code": "ES",
+        "is_online": false,
+        "venue": "Fira Gran Via"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 875,
+        "price_currency": "EUR",
+        "cost_level": "premium",
+        "notes": "No separate co-located ticket: requires the KubeCon + CloudNativeCon Europe 2027 All-Access pass. Individual standard EUR 875 excl. 21% VAT (Nov 19 2026-Feb 4 2027); Academic EUR 250 (restricted). Checked 2026-12-17."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://sessionize.com/cncf-hosted-co-located-events-europe-2027/",
+        "cfp_open_date": null,
+        "cfp_close_date": "2026-11-30",
+        "cfp_timezone": null,
+        "cfp_status": "closed"
+      },
+      "notes": "CNCF-hosted KubeCon EU co-located day: GPU-first AI cloud platforms on Kubernetes.",
+      "timezone": "Europe/Madrid",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "open-sovereign-ai-cloud-day-europe-2027",
+      "name": "Open Sovereign AI + Cloud Day Europe 2027",
+      "event_url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/open-sovereign-ai-cloud-day/",
+      "start_date": "2027-03-15",
+      "end_date": "2027-03-15",
+      "delivery": "in_person",
+      "event_type": "summit",
+      "tags": [
+        "cloud-native",
+        "sovereign-cloud",
+        "co-located"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Barcelona",
+        "region": "Catalonia",
+        "country": "Spain",
+        "country_code": "ES",
+        "is_online": false,
+        "venue": "Fira Gran Via"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 875,
+        "price_currency": "EUR",
+        "cost_level": "premium",
+        "notes": "No separate co-located ticket: requires the KubeCon + CloudNativeCon Europe 2027 All-Access pass. Individual standard EUR 875 excl. 21% VAT (Nov 19 2026-Feb 4 2027); Academic EUR 250 (restricted). Event page does not list its own price; assumed covered by the All-Access pass like other CNCF co-located days."
+      },
+      "cfp": {
+        "has_cfp": false,
+        "cfp_url": null,
+        "cfp_open_date": null,
+        "cfp_close_date": null,
+        "cfp_timezone": null,
+        "cfp_status": "unknown"
+      },
+      "notes": "CNCF-hosted KubeCon EU co-located day on operating sovereign cloud platforms. Validator confidence moderate (framing partly governance).",
+      "timezone": "Europe/Madrid",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "atlanta-cloud-ai-conference-2027",
+      "name": "Atlanta Cloud+AI Conference 2027",
+      "event_url": "https://atlcloudconf.com/",
+      "start_date": "2027-04-24",
+      "end_date": "2027-04-24",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "cloud",
+        "kubernetes",
+        "iac",
+        "sre",
+        "ai-infrastructure"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Marietta",
+        "region": "Georgia",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": false,
+        "venue": "Kennesaw State University, Marietta Campus"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Ticket prices not yet published; assumed free until confirmed. The 2026 edition was ~$15 on TicketLeap, so expect a low-cost ticket — re-check."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://sessionize.com/atlanta-cloudai-conference-2027",
+        "cfp_open_date": "2026-12-16",
+        "cfp_close_date": "2027-03-24",
+        "cfp_timezone": "America/New_York",
+        "cfp_status": "open"
+      },
+      "notes": "Community conference; 12 tracks incl. Kubernetes, IaC, Observability/SRE. Validator moderate confidence (agenda not yet published).",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "devopsdays-austin-2027",
+      "name": "DevOpsDays Austin 2027",
+      "event_url": "https://devopsdays.org/events/2027-austin/welcome/",
+      "start_date": "2027-05-11",
+      "end_date": "2027-05-12",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "devops"
+      ],
+      "source": "devopsdays.org",
+      "location": {
+        "city": "Austin",
+        "region": "Texas",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": false,
+        "venue": "Commons Event Center & Café, JJ Pickle campus, UT Austin"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Pricing not published; registration page is a placeholder. Assumed free until confirmed."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://talks.devopsdays.org/devopsdays-atx-2027/cfp",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-02-26",
+        "cfp_timezone": "America/Chicago",
+        "cfp_status": "open"
+      },
+      "notes": "Welcome page has a stray 2026 date (typo); 2027 dates confirmed on welcome and CFP pages.",
+      "timezone": "America/Chicago",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "bsides-dublin-2027",
+      "name": "Security BSides Dublin 2027",
+      "event_url": "https://www.bsidesdub.ie/",
+      "start_date": "2027-05-22",
+      "end_date": "2027-05-22",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "security",
+        "bsides",
+        "infosec"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Dublin",
+        "region": null,
+        "country": "Ireland",
+        "country_code": "IE",
+        "is_online": false,
+        "venue": "Trinity Business School, Trinity College"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Pricing not published (tickets via ti.to: Earlybird on sale 2026-12-07, general 2027-01-11); assumed free until confirmed."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://sessionize.com/security-bsides-dublin-2027/",
+        "cfp_open_date": "2026-12-01",
+        "cfp_close_date": "2027-01-17",
+        "cfp_timezone": "UTC",
+        "cfp_status": "open"
+      },
+      "notes": "BSides-Approved community infosec conference.",
+      "timezone": "Europe/Dublin",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "bsidesdayton-2027",
+      "name": "BSidesDayton 2027",
+      "event_url": "https://bsidesdayton.com/",
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-15",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "security",
+        "bsides",
+        "infosec"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Fairborn",
+        "region": "Ohio",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": false,
+        "venue": "Fairborn City Church"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "2027 price not published (Eventbrite); assumed free until confirmed. 2026 edition was ~$28."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://bsidesdayton.com/submissions",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-03-20",
+        "cfp_timezone": "America/New_York",
+        "cfp_status": "open"
+      },
+      "notes": "Community infosec conference.",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "bsides-kristiansand-2027",
+      "name": "BSides Kristiansand 2027",
+      "event_url": "https://www.bsideskrs.no/",
+      "start_date": "2027-06-04",
+      "end_date": "2027-06-04",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "security",
+        "bsides",
+        "infosec"
+      ],
+      "source": "dev.events",
+      "location": {
+        "city": "Kristiansand",
+        "region": null,
+        "country": "Norway",
+        "country_code": "NO",
+        "is_online": false,
+        "venue": "Noroff University College"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Ticket sales open later; assumed free until confirmed (speakers free)."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://sessionize.com/bsides-kristiansand-2027/",
+        "cfp_open_date": "2026-11-01",
+        "cfp_close_date": "2027-01-03",
+        "cfp_timezone": "Europe/Oslo",
+        "cfp_status": "open"
+      },
+      "notes": "CFP closes in 17 days. Apex domain bsideskrs.no failed to fetch; details from www. and Sessionize.",
+      "timezone": "Europe/Oslo",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "bsides-ics-ot-tampa-2027",
+      "name": "BSidesICS/OT Tampa 2027",
+      "event_url": "https://www.bsidesics.org/",
+      "start_date": "2027-02-08",
+      "end_date": "2027-02-08",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "security",
+        "ics",
+        "ot",
+        "bsides"
+      ],
+      "source": "bsides.org",
+      "location": {
+        "city": "Tampa",
+        "region": "Florida",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": false,
+        "venue": null
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Pricing not published (Humanitix); assumed free until confirmed."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://www.surveymonkey.com/r/6RHWXZP",
+        "cfp_open_date": null,
+        "cfp_close_date": "2026-11-25",
+        "cfp_timezone": null,
+        "cfp_status": "closed"
+      },
+      "notes": "ICS/OT security community conference; venue TBA. Separate from BSides Tampa (April 2027).",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "bsides-helsinki-2027",
+      "name": "BSides Helsinki 2027",
+      "event_url": "https://bsideshelsinki.fi/",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-13",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "security",
+        "bsides",
+        "infosec"
+      ],
+      "source": "bsides.org",
+      "location": {
+        "city": "Helsinki",
+        "region": null,
+        "country": "Finland",
+        "country_code": "FI",
+        "is_online": false,
+        "venue": null
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Tickets \"opening soon\"; assumed free until confirmed."
+      },
+      "cfp": {
+        "has_cfp": false,
+        "cfp_url": null,
+        "cfp_open_date": null,
+        "cfp_close_date": null,
+        "cfp_timezone": null,
+        "cfp_status": "unknown"
+      },
+      "notes": "DATE UNVERIFIED: official site says date \"announced soon\"; 2027-03-13 comes from the bsides.org feed only. CFP page says \"details soon\".",
+      "timezone": "Europe/Helsinki",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "bsides-space-coast-2027",
+      "name": "BSides Space Coast 2027",
+      "event_url": "https://bsidesspacecoast.com/",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-13",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "security",
+        "bsides",
+        "infosec"
+      ],
+      "source": "bsides.org",
+      "location": {
+        "city": "Melbourne",
+        "region": "Florida",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": false,
+        "venue": "Eastern Florida State College, CITE Building 17"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Site says only \"deliberately low\"; Eventbrite shows no prices; assumed free until confirmed. Free tickets for veterans and students."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://forms.gle/aFdkyfGBtYtpVYm58",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-01-09",
+        "cfp_timezone": null,
+        "cfp_status": "open"
+      },
+      "notes": "Community infosec conference incl. cloud/DFIR/space systems topics.",
+      "timezone": "America/New_York",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "bsides-reykjavik-2027",
+      "name": "BSides Reykjavik 2027",
+      "event_url": "https://bsidesreykjavik.com/",
+      "start_date": "2027-03-16",
+      "end_date": "2027-03-17",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "security",
+        "bsides",
+        "infosec"
+      ],
+      "source": "bsides.org",
+      "location": {
+        "city": "Reykjavik",
+        "region": null,
+        "country": "Iceland",
+        "country_code": "IS",
+        "is_online": false,
+        "venue": "Valsheimili"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Site describes itself as a free community-driven conference; ticket sales not started."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://cfp.bsidesreykjavik.com/2027/cfp",
+        "cfp_open_date": "2026-09-24",
+        "cfp_close_date": "2026-10-22",
+        "cfp_timezone": null,
+        "cfp_status": "closed"
+      },
+      "notes": "Dates 2027-03-16..17 from the schedule page (CFP page lists only 17 March). Feed country value \"210\" corrected to Iceland/IS.",
+      "timezone": "Atlantic/Reykjavik",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "bsides-ot-uk-2027",
+      "name": "BSides OT UK 2027",
+      "event_url": "https://www.bsidesot.uk/",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-09",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "security",
+        "ot",
+        "ics",
+        "bsides"
+      ],
+      "source": "bsides.org",
+      "location": {
+        "city": "Manchester",
+        "region": null,
+        "country": "United Kingdom",
+        "country_code": "GB",
+        "is_online": false,
+        "venue": "Manchester Central Convention Complex"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Early Bird sold out; general release \"available soon\" via Eventbrite; price unverified (search snippet suggested ~GBP 10-15 but not used). Assumed free until confirmed."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://pretalx.com/bsides-ot-uk-2027/cfp",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-01-03",
+        "cfp_timezone": "Europe/London",
+        "cfp_status": "open"
+      },
+      "notes": "OT/ICS security community conference; official page shows only \"2027\" — the 2027-04-09 date is confirmed on Eventbrite.",
+      "timezone": "Europe/London",
+      "last_verified_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "id": "bsides-idaho-falls-2027",
+      "name": "BSides Idaho Falls 2027",
+      "event_url": "https://www.bsidesidahofalls.org/",
+      "start_date": "2027-04-16",
+      "end_date": "2027-04-17",
+      "delivery": "in_person",
+      "event_type": "conference",
+      "tags": [
+        "security",
+        "bsides",
+        "infosec"
+      ],
+      "source": "bsides.org",
+      "location": {
+        "city": "Idaho Falls",
+        "region": "Idaho",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": false,
+        "venue": "College of Eastern Idaho"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Pricing not published (registration not open); assumed free until confirmed."
+      },
+      "cfp": {
+        "has_cfp": false,
+        "cfp_url": null,
+        "cfp_open_date": null,
+        "cfp_close_date": null,
+        "cfp_timezone": null,
+        "cfp_status": "unknown"
+      },
+      "notes": "Site says CFP is closed. Dates 2027-04-16..17 from official site (feed listed only 04-16).",
+      "timezone": "America/Boise",
+      "last_verified_at": "2026-12-17T00:00:00Z"
     }
   ]
 }
