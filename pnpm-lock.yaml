@@ -63,7 +63,7 @@ importers:
         specifier: ^16.5.3
         version: 16.5.3(@typescript-eslint/parser@8.76.0(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3))(eslint@10.17.0(jiti@2.7.0))(typescript@6.0.3)
       postcss:
-        specifier: ^8.5.35
+        specifier: ^8.5.34
         version: 8.5.35
       shadcn:
         specifier: ^4.24.1
