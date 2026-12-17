@@ -12637,6 +12637,179 @@
       },
       "timezone": "Asia/Tokyo",
       "notes": "Found in Phase 4 devopsdays crawl. CFP date may be unconfirmed (organizer site says call for speakers in preparation). Sessions in Japanese and English."
+    },
+    {
+      "event_type": "conference",
+      "source": "cfp-tracker",
+      "last_verified_at": "2026-12-17T00:00:00Z",
+      "created_at": "2026-12-17T00:00:00Z",
+      "updated_at": "2026-12-17T00:00:00Z",
+      "id": "platformday-nyc-2027-q1",
+      "name": "PLATFORMday NYC 2027 Q1",
+      "event_url": "https://platformday.com/2027-nyc-q1/",
+      "start_date": "2027-02-25",
+      "end_date": "2027-02-25",
+      "delivery": "in_person",
+      "tags": [
+        "platform-engineering",
+        "sre",
+        "devops"
+      ],
+      "location": {
+        "city": "New York",
+        "region": "New York",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": false,
+        "venue": "Harness HQ, 45 W 45th St, 7th Floor, New York, NY 10036"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 74,
+        "price_currency": "USD",
+        "cost_level": "budget",
+        "notes": "Early Bird Personal $74 until 2027-01-13; Personal $150 after; Corporate $149 early / $299 after. Currency inferred from $ symbol."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://cfp.ninja/e/platformday-2027-nyc-q1",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-01-28",
+        "cfp_timezone": "UTC",
+        "cfp_status": "open"
+      },
+      "timezone": "America/New_York",
+      "notes": "Platform engineering community conference; 10+ speakers, 1 track, 80+ attendees expected. Sponsors include Harness. CFP event page on cfp.ninja verified to name this event; submit form not tested."
+    },
+    {
+      "event_type": "conference",
+      "source": "cfp-tracker",
+      "last_verified_at": "2026-12-17T00:00:00Z",
+      "created_at": "2026-12-17T00:00:00Z",
+      "updated_at": "2026-12-17T00:00:00Z",
+      "id": "platformcon-live-day-london-2027",
+      "name": "PlatformCon Live Day London 2027",
+      "event_url": "https://platformcon.com/london",
+      "start_date": "2027-06-22",
+      "end_date": "2027-06-22",
+      "delivery": "in_person",
+      "tags": [
+        "platform-engineering",
+        "devops",
+        "sre",
+        "internal-developer-platform"
+      ],
+      "location": {
+        "city": "London",
+        "region": "England",
+        "country": "United Kingdom",
+        "country_code": "GB",
+        "is_online": false,
+        "venue": "Convene Sancroft, St Paul's, London"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 199,
+        "price_currency": "GBP",
+        "cost_level": "standard",
+        "notes": "Super early bird £199, early bird £299, late bird £499. Group discounts via liveday@platformcon.com."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://sessionize.com/platformcon-live-day-london-2027",
+        "cfp_open_date": null,
+        "cfp_close_date": "2027-02-07",
+        "cfp_timezone": "Europe/London",
+        "cfp_status": "open"
+      },
+      "timezone": "Europe/London",
+      "notes": "Part of PlatformCon Flagship Week. Venue per Sessionize; official page says only \"St Paul's, London\". Event timezone inferred from location."
+    },
+    {
+      "event_type": "conference",
+      "source": "cfp-tracker",
+      "last_verified_at": "2026-12-17T00:00:00Z",
+      "created_at": "2026-12-17T00:00:00Z",
+      "updated_at": "2026-12-17T00:00:00Z",
+      "id": "platformcon-live-day-new-york-2027",
+      "name": "PlatformCon Live Day New York 2027",
+      "event_url": "https://platformcon.com/new-york",
+      "start_date": "2027-06-24",
+      "end_date": "2027-06-24",
+      "delivery": "in_person",
+      "tags": [
+        "platform-engineering",
+        "devops",
+        "internal-developer-platform",
+        "cloud-native"
+      ],
+      "location": {
+        "city": "New York",
+        "region": "New York",
+        "country": "United States",
+        "country_code": "US",
+        "is_online": false,
+        "venue": "Convene 30 Hudson Yards, 30 Hudson Yards, New York, NY 10001"
+      },
+      "cost": {
+        "is_free": false,
+        "lowest_price": 99,
+        "price_currency": "USD",
+        "cost_level": "budget",
+        "notes": "Super early bird $99, early bird $299, late bird $499 per platformcon.com. Luma ticket page shows all tiers as 0 with no currency (conflicts with official page; official used)."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://sessionize.com/platformcon-new-york-2027",
+        "cfp_open_date": "2026-12-11",
+        "cfp_close_date": "2027-02-07",
+        "cfp_timezone": "America/New_York",
+        "cfp_status": "open"
+      },
+      "timezone": "America/New_York",
+      "notes": "Part of PlatformCon Flagship Week. Street address taken from Luma."
+    },
+    {
+      "event_type": "conference",
+      "source": "cfp-tracker",
+      "last_verified_at": "2026-12-17T00:00:00Z",
+      "created_at": "2026-12-17T00:00:00Z",
+      "updated_at": "2026-12-17T00:00:00Z",
+      "id": "platformcon-virtual-2027",
+      "name": "PlatformCon Virtual 2027",
+      "event_url": "https://platformcon.com",
+      "start_date": "2027-06-21",
+      "end_date": "2027-06-25",
+      "delivery": "online",
+      "tags": [
+        "platform-engineering",
+        "internal-developer-platform",
+        "agentic-ai",
+        "devops"
+      ],
+      "location": {
+        "city": null,
+        "region": null,
+        "country": "Online",
+        "country_code": "XX",
+        "is_online": true,
+        "venue": "Online"
+      },
+      "cost": {
+        "is_free": true,
+        "lowest_price": null,
+        "cost_level": "free",
+        "notes": "Virtual attendance stated as free on platformcon.com."
+      },
+      "cfp": {
+        "has_cfp": true,
+        "cfp_url": "https://sessionize.com/platformcon-virtual-2027",
+        "cfp_open_date": "2026-12-11",
+        "cfp_close_date": "2027-02-07",
+        "cfp_timezone": "Europe/Berlin",
+        "cfp_status": "open"
+      },
+      "notes": "Online component of PlatformCon Flagship Week; talks pre-recorded (15 min), practitioners only, speaker notifications by 2027-02-16. Exact dates per Sessionize (homepage says only \"June 2027\")."
     }
   ]
 }
